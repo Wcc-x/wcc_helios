@@ -14,4 +14,7 @@ RALL简单原则
 初始化就指定栈大小，任务数量，时钟周期，rtos总开关
 然后模版进行一个递归调用
 首先有一个kernelConfig 分配调度所有资源
-初始化kernelConfig 之后，ResourceAllocator自动进行全局进行分配资源
+初始化kernelConfig 之后，ResoureAllocator自动进行全局进行分配资源
+
+实际任务切换是通过数据结构驱动
+任务切换是通过任务链表实现的，两个任务栈不进行析构，而是将任务从任务链表中移除任务，但是任务资源和状态得到保存

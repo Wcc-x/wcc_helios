@@ -1,0 +1,6 @@
+[
+{
+  "directory": "c:\\Users\\WangChuancheng\\Desktop\\wcc_helios",
+  "arguments": ["D:\\14.3 rel1\\bin\\arm-none-eabi-g++.exe", "-c", "--target=x86_64-pc-windows-msvc", "-std=c++17", "-I.", "-fexceptions", "-o", "build\\.objs\\wcc_helios\\windows\\x64\\src\\main.cpp.obj", "src\\main.cpp"],
+  "file": "src\\main.cpp"
+}]
